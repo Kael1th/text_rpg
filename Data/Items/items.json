@@ -1,0 +1,20 @@
+{
+  "weapons": {
+    "excalibur": {
+      "name": "Excalibur",
+      "weapon_type": "LONGSWORD",
+      "damage": 350,
+      "damage_type": "MAGIC",
+      "attack_speed": 1.2
+    }
+  },
+  "armor": {
+    "diamond_chest": {
+      "name": "Diamond Chestplate",
+      "armor_type": "MEDIUM",
+      "slot": "CHEST",
+      "defense": 8,
+      "weight": 13.7
+    }
+  }
+}
